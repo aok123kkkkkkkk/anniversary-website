@@ -1,54 +1,23 @@
-body {
-  margin: 0;
-  font-family: 'Tahoma', sans-serif;
-  background-color: #fdf6f8;
-  color: #333;
-}
-
-.header {
-  background-color: #800000; /* สี maroon */
-  color: white;
-  padding: 40px 20px;
-  text-align: center;
-}
-
-.header h1 {
-  margin-bottom: 10px;
-  font-size: 32px;
-}
-
-nav ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-nav ul li {
-  display: inline-block;
-  margin: 0 15px;
-}
-
-nav ul li a {
-  color: #fff;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  gap: 20px;
-  padding: 40px;
-  background-color: #fff;
-}
-
-.gallery img {
-  width: 100%;
+.next-button {
+  background-color: #f5e9d9;
+  color: #7a2a1c;
+  padding: 14px 28px;
+  border: none;
   border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-  transition: transform 0.3s;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 40px;
+  display: inline-block;
+  text-decoration: none;
+  font-family: "Georgia", serif;
+  font-style: italic;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: background-color 0.3s ease;
 }
 
-.gallery img:hover {
-  transform: scale(1.05);
+.next-button:hover {
+  background-color: #ffe3c6;
+}
+.text-center {
+  text-align: center;
 }
